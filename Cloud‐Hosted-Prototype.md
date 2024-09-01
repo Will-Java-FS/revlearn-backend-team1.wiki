@@ -10,3 +10,6 @@ http://ec2-54-227-225-116.compute-1.amazonaws.com
 ### Get All Courses
 * http://54.227.225.116/api/v1/course/all
 * http://ec2-54-227-225-116.compute-1.amazonaws.com/api/v1/course/all
+### Get All Users
+* http://54.227.225.116/api/v1/user
+* http://ec2-54-227-225-116.compute-1.amazonaws.com/api/v1/user
