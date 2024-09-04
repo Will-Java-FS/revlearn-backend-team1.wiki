@@ -1,4 +1,4 @@
-### API Subdomain DNS
+### API Subdomain
 http://api.revaturelearn.com/
 ### Example Requests
 #### Swagger
