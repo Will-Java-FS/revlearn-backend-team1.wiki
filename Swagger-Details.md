@@ -2,10 +2,10 @@ Use the Operation Annotation to add details to your routes' Swagger UI documenta
 
 Example controller method
 ```    
-    @PatchMapping("{programId}/removeCourse/{courseId}")
-    @Operation(summary = "Remove a Course from a Program", description = "Remove a course from a program.", tags = {"program"})
-    public MessageDTO removeCourseFromProgram(@PathVariable Long programId, @PathVariable Long courseId) {
-        return programService.removeCourseFromProgram(programId, courseId);
+    @PutMapping("{programId}")
+    @Operation(summary = "Update a Program", description = "Update an existing program.", tags = {"program"})
+    public ProgramResDTO updateProgram(@PathVariable Long programId, @RequestBody ProgramReqDTO programReqDTO) {
+        return programService.updateProgram(programId, programReqDTO);
     }
 ```
 
